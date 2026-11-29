@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PodcastRack — A Fast, Private Podcast Player for iPhone &amp; CarPlay</title>
+  <meta
+    name="description"
+    content="No ads. No accounts. Zero tracking. PodcastRack is an iOS & CarPlay podcast player built for 5 shows or 1,000+, with Smart Up Next, Routine Mixes, and Enhance Voice."
+  />
+  <meta property="og:title" content="PodcastRack: Player & Mixes" />
+  <meta
+    property="og:description"
+    content="Stop scrolling past 40 unplayed episodes. Smart Up Next explains every pick, and Routine Mixes lock in zero-surprise queues for your drive or workout."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://podcastrack.app/" />
+  <link rel="canonical" href="https://podcastrack.app/" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f5f6fa" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0c0c0e" media="(prefers-color-scheme: dark)" />
+  <link id="favicon" rel="icon" type="image/png" href="assets/app-icon.png" />
+  <link rel="shortcut icon" type="image/png" href="assets/app-icon.png" />
+  <link rel="apple-touch-icon" href="assets/app-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="PodcastRack Home">
+        <picture>
+          <source srcset="assets/app-icon-dark.png" media="(prefers-color-scheme: dark)" />
+          <img src="assets/app-icon.png" alt="" class="brand-icon" />
+        </picture>
+        <span class="brand-name">PodcastRack</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#story">Overview</a>
+        <a href="#mixes">Routine Mixes</a>
+        <a href="#audio">Audio &amp; CarPlay</a>
+        <a href="#support">Support</a>
+        <a href="#privacy">Privacy</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          href="https://apps.apple.com/us/app/podcast-rack-player-mixes/id6802477561"
+          class="nav-cta"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Get the App
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="mobile-nav" hidden>
+      <a href="#story">Overview</a>
+      <a href="#mixes">Routine Mixes</a>
+      <a href="#audio">Audio &amp; CarPlay</a>
+      <a href="#support">Support</a>
+      <a href="#privacy">Privacy</a>
+      <a
+        href="https://apps.apple.com/us/app/podcast-rack-player-mixes/id6802477561"
+        class="nav-cta"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Download on the App Store
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero: Things 3 / Apple clarity -->
+    <section class="hero">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="kicker">PodcastRack: Player &amp; Mixes &middot; iPhone &amp; CarPlay</p>
+          <h1>Stop managing a podcast queue. Just press play.</h1>
+          <p class="hero-lead">
+            Spotify buries your shows under music and video. Apple Podcasts leaves you scrolling
+            past 40 unplayed episodes. PodcastRack is built purely for podcast listeners—fast
+            with 1,000+ shows, zero ads or accounts, a Smart Up Next queue that explains every
+            pick, and Routine Mixes when you want zero surprises.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              href="https://apps.apple.com/us/app/podcast-rack-player-mixes/id6802477561"
+              class="app-store-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Download PodcastRack: Player & Mixes on the App Store"
+            >
+              <img
+                src="assets/app-store-badge.svg"
+                alt="Download on the App Store"
+                class="app-store-svg"
+              />
+            </a>
+            <span class="hero-note">Free core player &middot; No login &middot; OPML import</span>
+          </div>
+        </div>
+
+        <div class="hero-stage">
+          <div class="device-frame device-iphone" data-screen-key="home" aria-label="PodcastRack running on iPhone">
+            <img
+              id="hero-screen"
+              class="device-screen"
+              src="assets/iphone-01-home.jpg"
+              alt="PodcastRack Listen Now screen showing Smart Up Next and Jump Back In"
+            />
+            <img
+              class="device-bezel"
+              src="assets/iphone-17-pro-silver.png"
+              alt=""
+              aria-hidden="true"
+            />
+          </div>
+
+          <div class="stage-controls">
+            <div class="screen-switcher" role="tablist" aria-label="Switch app screenshot">
+              <button
+                type="button"
+                class="switch-btn is-active"
+                role="tab"
+                aria-selected="true"
+                data-key="home"
+                data-alt="PodcastRack Listen Now screen showing Smart Up Next and Jump Back In"
+              >
+                Listen Now
+              </button>
+              <button
+                type="button"
+                class="switch-btn"
+                role="tab"
+                aria-selected="false"
+                data-key="library"
+                data-alt="PodcastRack Library screen showing Unplayed filter and show artwork grid"
+              >
+                Library
+              </button>
+              <button
+                type="button"
+                class="switch-btn"
+                role="tab"
+                aria-selected="false"
+                data-key="mixes"
+                data-alt="PodcastRack Listening Mixes screen showing Long Drive Backlog and Daily Workout"
+              >
+                Mixes
+              </button>
+              <button
+                type="button"
+                class="switch-btn"
+                role="tab"
+                aria-selected="false"
+                data-key="discover"
+                data-alt="PodcastRack Discover screen showing Private RSS Link and Top Charts"
+              >
+                Discover
+              </button>
+            </div>
+
+            <div class="device-switcher" role="group" aria-label="Device frame">
+              <button type="button" class="device-btn is-active" data-device="iphone">iPhone</button>
+              <button type="button" class="device-btn" data-device="duo">iPhone Duo</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Positioning strip (Dunford / 37signals) -->
+    <section class="manifesto">
+      <div class="container manifesto-inner">
+        <p class="manifesto-statement">
+          Whether you&rsquo;re coming from Apple Podcasts, Spotify, Overcast, or Pocket Casts,
+          you shouldn&rsquo;t have to manually triage an inbox every morning—or guess what an
+          algorithm is doing. PodcastRack remembers where you left off, respects serial order,
+          and starts playing in one tap when you get in the car.
+        </p>
+      </div>
+    </section>
+
+    <!-- Chapter 1: Smart Up Next -->
+    <section id="story" class="feature-chapter">
+      <div class="container chapter-grid">
+        <div class="chapter-media">
+          <div class="device-frame device-frame-sm device-iphone" data-screen-key="home">
+            <img
+              class="device-screen"
+              src="assets/iphone-01-home.jpg"
+              alt="Listen Now with Smart Up Next and Why? button"
+            />
+            <img
+              class="device-bezel"
+              src="assets/iphone-17-pro-silver.png"
+              alt=""
+              aria-hidden="true"
+            />
+          </div>
+        </div>
+
+        <div class="chapter-copy">
+          <span class="chapter-label">Smart Up Next</span>
+          <h2>It picks what to play next—and shows its work.</h2>
+          <p>
+            Open most podcast apps and you&rsquo;re staring at a wall of 40 unplayed episodes.
+            Smart Up Next learns your listening routine on your device, keeps serial stories in
+            chapter order, and puts one clear episode at the top.
+          </p>
+          <p>
+            Curious why? Tap <strong>Why?</strong> to see the exact signals behind the pick—habit
+            timing, unfinished progress, or whether it&rsquo;s already downloaded. Not in the mood?
+            Tap <strong>Another Choice</strong> and move on.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 2: Library -->
+    <section class="feature-chapter feature-chapter-alt">
+      <div class="container chapter-grid chapter-grid-reverse">
+        <div class="chapter-media">
+          <div class="device-frame device-frame-sm device-iphone" data-screen-key="library">
+            <img
+              class="device-screen"
+              src="assets/iphone-02-library.jpg"
+              alt="PodcastRack Library grid with Unplayed filter"
+            />
+            <img
+              class="device-bezel"
+              src="assets/iphone-17-pro-silver.png"
+              alt=""
+              aria-hidden="true"
+            />
+          </div>
+        </div>
+
+        <div class="chapter-copy">
+          <span class="chapter-label">Your Library</span>
+          <h2>Fast whether you follow 5 shows or 1,000+.</h2>
+          <p>
+            Heavy podcast listeners shouldn&rsquo;t get punished with laggy lists. PodcastRack
+            keeps your shows in a clean visual rack with instant filtering, an
+            <strong>Unplayed</strong> toggle, and background episode downloads that respect your
+            storage with auto-delete rules.
+          </p>
+          <p>
+            Switching from Overcast, Castro, Pocket Casts, or Apple Podcasts? Export an OPML file
+            and bring your entire library over in thirty seconds.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 3: Routine Mixes -->
+    <section id="mixes" class="feature-chapter">
+      <div class="container chapter-grid">
+        <div class="chapter-media">
+          <div class="device-frame device-frame-sm device-iphone" data-screen-key="mixes">
+            <img
+              class="device-screen"
+              src="assets/iphone-03-mixes.jpg"
+              alt="Listening Mixes screen showing Long Drive Backlog, Daily Workout, and Replay From Episode 1"
+            />
+            <img
+              class="device-bezel"
+              src="assets/iphone-17-pro-silver.png"
+              alt=""
+              aria-hidden="true"
+            />
+          </div>
+        </div>
+
+        <div class="chapter-copy">
+          <span class="chapter-label">Routine Mixes &middot; Pro</span>
+          <h2>Zero surprises for drives, workouts, and backlogs.</h2>
+          <p>
+            Sometimes you don&rsquo;t want an algorithm at all—you want a predictable queue built
+            for a specific moment. Routine Mixes let you pick the shows, set the order
+            (<em>newest first</em>, <em>oldest first</em>, or <em>balanced</em>), cap the total
+            time, and pre-download the whole session before you lose signal.
+          </p>
+          <ul class="detail-list">
+            <li><strong>Long Drive Backlog</strong> — 4 shows, oldest first, timed to ~90 minutes</li>
+            <li><strong>Daily Workout</strong> — your 2 high-energy staples, newest first</li>
+            <li><strong>Replay From Episode 1</strong> — binge a favorite series in order</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 4: Private Feeds & Discover -->
+    <section class="feature-chapter feature-chapter-alt">
+      <div class="container chapter-grid chapter-grid-reverse">
+        <div class="chapter-media">
+          <div class="device-frame device-frame-sm device-iphone" data-screen-key="discover">
+            <img
+              class="device-screen"
+              src="assets/iphone-04-discover.jpg"
+              alt="Discover screen with Private or Member RSS Link and Top Charts"
+            />
+            <img
+              class="device-bezel"
+              src="assets/iphone-17-pro-silver.png"
+              alt=""
+              aria-hidden="true"
+            />
+          </div>
+        </div>
+
+        <div class="chapter-copy">
+          <span class="chapter-label">Private &amp; Member Feeds</span>
+          <h2>Patreon, Substack, and private RSS—locked in Keychain.</h2>
+          <p>
+            Paid and member-only feeds belong in your player, not a separate browser tab. Paste
+            any private or HTTP Basic-authenticated RSS link and PodcastRack stores your
+            credentials in Apple Keychain. Manual feeds are never submitted to external
+            directories.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Audio, CarPlay & Pricing (Ogilvy specificity + 37signals honesty) -->
+    <section id="audio" class="specs-section">
+      <div class="container">
+        <div class="specs-header">
+          <span class="chapter-label">Crafted for Listening</span>
+          <h2>The details you notice ten minutes into a drive.</h2>
+        </div>
+
+        <div class="specs-grid">
+          <div class="spec-item">
+            <h3>Enhance Voice</h3>
+            <p>
+              Real-time speech clarity and loudness levelling (-17 dBFS target with peak
+              limiting) so quiet hosts and loud ad reads stay balanced—automatically adapting to
+              your phone speaker, headphones, home audio, or car.
+            </p>
+          </div>
+
+          <div class="spec-item">
+            <h3>Native CarPlay</h3>
+            <p>
+              Browse followed shows and recent episodes right from your dashboard with crisp
+              artwork, serial continuation, and reliable lock-screen/steering-wheel controls.
+            </p>
+          </div>
+
+          <div class="spec-item">
+            <h3>Per-Show Speed &amp; Chapters</h3>
+            <p>
+              Remember a different playback speed for every show, set a sleep timer, and jump
+              through Podlove and Podcasting 2.0 chapters without losing your place.
+            </p>
+          </div>
+
+          <div class="spec-item">
+            <h3>Free Core. Optional Pro.</h3>
+            <p>
+              Following shows, Smart Up Next, Enhance Voice, private feeds, OPML, downloads, and
+              CarPlay are free. <strong>PodcastRack Pro</strong> (monthly or annual with a 7-day
+              free trial) supports independent development and unlocks Routine Mixes, 3-episode
+              Smart Up Next look-ahead, and 365-day listening insights.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support Section -->
+    <section id="support" class="docs-section">
+      <div class="container docs-layout">
+        <div class="docs-intro">
+          <span class="chapter-label">Support</span>
+          <h2>Common questions &amp; troubleshooting.</h2>
+          <p>
+            Most questions about Smart Up Next, Routine Mixes, private feeds, downloads, and
+            Enhance Voice are answered right here.
+          </p>
+        </div>
+
+        <div class="faq-column">
+          <details class="faq-row" open>
+            <summary>Why did Smart Up Next pick this episode—and how do I change it?</summary>
+            <p>
+              Tap <strong>Why?</strong> on the Up Next card to see the exact local scoring reasons
+              (listening habit timing, unfinished progress, freshness, download status, or serial
+              episode order). Tap <strong>Another Choice</strong> to switch to the next best pick,
+              or play any episode directly from your Library.
+            </p>
+          </details>
+
+          <details class="faq-row">
+            <summary>My Routine Mix ended early or skipped an episode.</summary>
+            <p>
+              Routine Mixes are finite sessions (up to 50 episodes) and stop cleanly after the
+              final episode. Episodes without a published duration are skipped in timed mixes, and
+              serial shows won&rsquo;t jump ahead past an unplayed or unavailable earlier episode.
+              Starting another show or tapping <strong>Play Next</strong> manually ends the active
+              mix.
+            </p>
+          </details>
+
+          <details class="faq-row">
+            <summary>A Patreon, Substack, or private RSS feed won&rsquo;t load.</summary>
+            <p>
+              In <strong>Discover</strong>, tap <strong>Have a Private or Member RSS Link?</strong>
+              and paste the full feed URL. If the feed requires a username and password (HTTP
+              Basic auth), enter them there—credentials are saved in Apple Keychain on your
+              device and are never sent to external directories.
+            </p>
+          </details>
+
+          <details class="faq-row">
+            <summary>Downloads are using too much space or didn&rsquo;t start automatically.</summary>
+            <p>
+              Check <strong>Settings</strong> for your auto-delete preference (immediately after
+              listening, after 24 hours, or never). Automatic downloads run when iOS schedules
+              background refresh; you can also pull down to refresh a show or tap
+              <strong>Download Mix</strong> manually on Wi-Fi.
+            </p>
+          </details>
+
+          <details class="faq-row">
+            <summary>Audio levels sound uneven, or Enhance Voice isn&rsquo;t active.</summary>
+            <p>
+              <strong>Enhance Voice</strong> automatically adapts to your active output (Phone
+              Speaker, Headphones, Home Audio, or Car) to balance quiet speech and loud segments.
+              Note that Apple does not allow real-time audio-tap processing on HLS streams;
+              standard MP3/AAC podcast files are processed normally.
+            </p>
+          </details>
+
+          <details class="faq-row">
+            <summary>How do I import/export OPML or restore PodcastRack Pro?</summary>
+            <p>
+              Import or export your subscriptions via OPML anytime in <strong>Settings</strong>.
+              If you reinstalled the app or switched devices, open
+              <strong>Settings &rarr; PodcastRack Pro &rarr; Restore Purchases</strong>.
+            </p>
+          </details>
+
+          <details class="faq-row support-fallback">
+            <summary>Still didn&rsquo;t find what you need?</summary>
+            <p>
+              If you hit a bug or a broken feed, email
+              <a href="mailto:support@podcastrack.app?subject=Podcast%20Rack%20Support">support@podcastrack.app</a>
+              with your iOS version and the show name or RSS URL. For audio issues, include the
+              summary from <strong>Settings &rarr; Diagnostics &amp; Privacy &rarr; Share playback
+              diagnostics</strong>.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy Section -->
+    <section id="privacy" class="docs-section docs-section-alt">
+      <div class="container docs-layout">
+        <div class="docs-intro">
+          <span class="chapter-label">Privacy Policy</span>
+          <h2>No accounts. No ad SDKs. Plain English.</h2>
+          <p>
+            Last updated November 29, 2026 &middot; Applies to
+            <strong>PodcastRack: Player &amp; Mixes</strong>.
+          </p>
+        </div>
+
+        <div class="privacy-column">
+          <div class="privacy-item">
+            <h3>Stored on your device</h3>
+            <p>
+              PodcastRack does not require an account and does not collect your name, email, or
+              location. Followed shows, Routine Mixes, playback progress, listening insights,
+              downloads, and artwork caches stay locally on your device. Private feed
+              credentials are stored in Apple Keychain.
+            </p>
+          </div>
+
+          <div class="privacy-item">
+            <h3>Direct publisher &amp; directory requests</h3>
+            <p>
+              RSS feeds, metadata, artwork, and audio files are fetched directly from each
+              podcast&rsquo;s publisher, subject to their privacy practices. Directory searches
+              contact Apple Podcasts and Podcast Index via our search proxy (cache keys are
+              hashed; request logging is disabled). Private and manual feeds are never submitted
+              to external directories.
+            </p>
+          </div>
+
+          <div class="privacy-item">
+            <h3>Optional unlinked listening totals</h3>
+            <p>
+              To power public show-connection discovery, PodcastRack can share unlinked daily
+              totals for public directory shows (public podcast ID/URL, UTC day, whole minutes,
+              play/completion counts, and 30-day public show-pair counts) using a one-time
+              random retry ID. It never sends a user, device, or installation ID, episode title,
+              playback position, timestamp, or library list—and private, authenticated, or
+              token-bearing feeds are always excluded. Turn this off anytime in
+              <strong>Settings</strong> to stop collection and clear pending local totals.
+            </p>
+          </div>
+
+          <div class="privacy-item">
+            <h3>Purchases, crash logs &amp; deletion</h3>
+            <p>
+              Pro subscriptions are handled by Apple via StoreKit; we never see your payment
+              details. Optional iOS crash logs are only shared if you enabled them in iOS
+              Settings. Deleting the app removes your local library, mixes, and cached audio.
+              Questions? Email <a href="mailto:support@podcastrack.app">support@podcastrack.app</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing CTA -->
+    <section class="closing-cta">
+      <div class="container closing-inner">
+        <picture>
+          <source srcset="assets/app-icon-dark.png" media="(prefers-color-scheme: dark)" />
+          <img src="assets/app-icon.png" alt="PodcastRack app icon" class="closing-icon" />
+        </picture>
+        <h2>Ready to just press play?</h2>
+        <p>Download PodcastRack: Player &amp; Mixes on the App Store.</p>
+        <a
+          href="https://apps.apple.com/us/app/podcast-rack-player-mixes/id6802477561"
+          class="app-store-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Download PodcastRack: Player & Mixes on the App Store"
+        >
+          <img
+            src="assets/app-store-badge.svg"
+            alt="Download on the App Store"
+            class="app-store-svg"
+          />
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year">2026</span> PodcastRack</span>
+      <div class="footer-links">
+        <a href="#story">Overview</a>
+        <a href="#mixes">Mixes</a>
+        <a href="#support">Support</a>
+        <a href="#privacy">Privacy</a>
+        <a
+          href="https://apps.apple.com/us/app/podcast-rack-player-mixes/id6802477561"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          App Store
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
